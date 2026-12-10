@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SlidePuzzle" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#3A1C71</item>
+        <item name="android:navigationBarColor">#3A1C71</item>
+        <item name="android:windowBackground">#3A1C71</item>
+    </style>
+</resources>
